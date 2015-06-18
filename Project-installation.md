@@ -31,6 +31,8 @@ php composer.phar dump-autoload --optimize
    * typical website based install
      - create a directory called httpd in your base install 
      - copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
+     - create a directory called /api/ in your httpd directory 
+     - copy the contents of [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) into your new httpd/api/ directory
     - set the virtual host configuration
 ```
 <Directory [base_path]/[install_instance]/httpd>
