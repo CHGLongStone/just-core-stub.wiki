@@ -1,3 +1,9 @@
+####Menu
+* [Project Summary](https://github.com/CHGLongStone/just-core-stub/wiki)
+* [APIs](https://github.com/CHGLongStone/just-core-stub/wiki/APIs)
+* [INSTALLATION](https://github.com/CHGLongStone/just-core-stub/wiki/Installation)
+
+
 #APIS
 
 An API in JCORE is an HTTP or CLI exposed directory that will load a specific set of plugins.
