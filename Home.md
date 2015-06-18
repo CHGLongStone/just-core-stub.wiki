@@ -6,9 +6,31 @@
 
 This project is an example of how to use the [just-core framework](https://github.com/CHGLongStone/just-core) 
 ##Project setup
-    - Private repository: git clone this project and delete the .git directory then add it to your own repository
+    - Private repository: 
+           - git clone this project
+           - delete the .git directory
+           - add it to your own repository
     - Public repository: feel free to fork this
- 
+
+##Project install
+###1)
+- git clone the project to your environment 
+###2)
+  you will need to have access to a shell in your environment to use the install script
+
+`[projectname]/install.sh`
+```
+curl -sS https://getcomposer.org/installer | php
+php composer.phar self-update
+php composer.phar install
+php composer.phar update
+php composer.phar dump-autoload --optimize 
+```
+###3) 
+  edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
+   
+
+
 ###The Layout
 the expected install is expected to use composer https://getcomposer.org/
 
