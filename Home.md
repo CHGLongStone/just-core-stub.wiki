@@ -27,8 +27,15 @@ All of the application business logic should be contained in separate directory 
 #####[INSTALL]/CONFIG/AUTOLOAD
 
 
-JCORE uses *.ini files for almost all configuration settings. basic settings are are in jcore.ini
-the settings for CACHE_SOURCE, DATA and LOG are discussed in those subsections
+JCORE uses *.php files for almost all configuration settings in a similar manner to Zend Framework configurations. 
+files use the name spaces
+error.php - an example file
+error.global.php - a global file (across repository installs)
+error.local.php - a file local to the particular instance
+
+These configuration files are loaded in the sequence *.global.php, *.local.php and the configuration arrays are *squashed* with the later definition taking precedence.
+
+ CACHE_SOURCE, DATA and LOG are discussed in those subsections
 pay particular attention to connections with MySQL when using multiple data sources
 
 ####JCORE/[CORE]
