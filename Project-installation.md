@@ -5,8 +5,7 @@
 * []()
 
 
-#INSTALLATION 
-##Project installation
+##Project install
 
 ###1)
 - git clone the project to your environment 
@@ -24,3 +23,5 @@ php composer.phar dump-autoload --optimize
 ```
 ###3) 
   edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
+   
+[Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
