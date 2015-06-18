@@ -29,9 +29,9 @@ php composer.phar dump-autoload --optimize
 ###4) 
   * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS) 
    * typical website based install
-    * create a directory called httpd in your base install 
-    * copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
-    * set the virtual host configuration
+     - create a directory called httpd in your base install 
+     - copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
+    - set the virtual host configuration
 ```
 <Directory [base_path]/[install_instance]/httpd>
 	DirectoryIndex index.php
