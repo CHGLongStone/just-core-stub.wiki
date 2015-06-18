@@ -49,7 +49,7 @@ php composer.phar dump-autoload --optimize
    * configure your web application server to allow access to this directory
     - set the virtual host configuration
 ```
-<Directory [base_path]/[install_instance]/httpd>
+<Directory [base_path]/[install_instance]/APIS/[myDirectory]>
 	DirectoryIndex index.php
 	AllowOverride All
 	Order allow,deny
