@@ -13,10 +13,11 @@ stub_AJAX
 This is your API harness, the [file](https://github.com/CHGLongStone/just-core-stub/blob/master/APIS/stub_AJAX/index.php) sets a couple basic settings then calls the bootstrap file [[projectname]/inip.php ](https://github.com/CHGLongStone/just-core-stub/blob/master/init.php)
 
 ###test.php
-this is a simple test of your installation, this should be removed in production installs 
+this is a simple test of your installation, as well as a form to call ajax requests to your API this should be removed in production installs 
+this variable `var API_PATH = 'http://just-core-stub.com';` must be updated
 
 ### send.php
-this is a simple form to test your API, this should be removed in production installs 
+this is a depricated form to test your API, this should be removed in production installs 
 
 ###DAO_example.php
 a sparse example on how to use the DAO layer
