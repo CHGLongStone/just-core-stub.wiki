@@ -11,7 +11,7 @@
 - git clone the project to your environment 
 
 ###2)
-  you will need to have access to a shell in your environment to use the install script
+  you will need to have access to a shell in your environment that supports curl and php at the command line to use the install script
 
 `[projectname]/install.sh`
 ```
