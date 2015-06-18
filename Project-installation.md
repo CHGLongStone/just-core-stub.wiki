@@ -27,7 +27,8 @@ php composer.phar dump-autoload --optimize
 [Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
 
 ###4) 
-  * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS) 
+  * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS)
+ 
 ####typical website based install
      - create a directory called httpd in your base install 
      - copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
