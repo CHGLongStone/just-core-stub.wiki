@@ -1,9 +1,14 @@
 
-#Application Structure
+#Project Summary
 
  
  <br> <br> <br>
 
+This project is an example of how to use the [just-core framework](https://github.com/CHGLongStone/just-core) 
+##Project setup
+    - Private repository: git clone this project and delete the .git directory then add it to your own repository
+    - Public repository: feel free to fork this
+ 
 ###The Layout
 the expected install is expected to use composer https://getcomposer.org/
 
