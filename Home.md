@@ -64,8 +64,7 @@ These configuration files are loaded in the sequence *.global.php, *.local.php a
 
 Keep your sensitive settings in *.local.php files. *.local.php files are already in the git ignore list so the will not be propagated by a sloppy programmer through your primary source control.
 
-####JCORE/[APIS]
-examples for HTTP or command line exposed directories 
+
 ####JCORE/[CACHE]
 default directory caching in the installed directory 
 ####JCORE/[SERVICES]
