@@ -25,3 +25,21 @@ php composer.phar dump-autoload --optimize
   edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
    
 [Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
+
+###4) 
+  * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS) 
+  * copy the example directory into your own directory 
+  * configure your web application server to allow access to this directory
+stub_AJAX 
+#### stub_AJAX example
+[project name]/APIS/stub_AJAX 
+* DAO_example.php
+* example.php
+* index.php
+* jquery-1.11.2.min.js
+* README.md
+* send.php
+* test.php
+
+
+
