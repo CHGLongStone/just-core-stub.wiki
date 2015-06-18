@@ -85,7 +85,7 @@ use composer to include 3rd party libraries
 
 ####JCORE:[foundation]
 vendor/just-core/foundation/CORE the foundation. 
-[just-core](https://github.com/CHGLongStone/just-core/wiki)
+[just-core service bus](https://github.com/CHGLongStone/just-core/wiki/just-core-service-bus)
 
 * Authentication/Authorization 
  * Cache (opcode and data) 
