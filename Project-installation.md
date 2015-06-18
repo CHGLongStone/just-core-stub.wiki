@@ -53,13 +53,6 @@ php composer.phar dump-autoload --optimize
 
 #### stub_AJAX example
 [[project name]/APIS/stub_AJAX ](https://github.com/CHGLongStone/just-core-stub/wiki/stub_AJAX-example)
-* DAO_example.php
-* example.php
-* index.php
-* jquery-1.11.2.min.js
-* README.md
-* send.php
-* test.php
 
 
 
