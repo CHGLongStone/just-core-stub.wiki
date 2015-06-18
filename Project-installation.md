@@ -43,7 +43,7 @@ php composer.phar dump-autoload --optimize
 	SetEnv APPLICATION_ENV "DEV"
 </Directory>
 ```
-  ** typical api based install
+  * typical api based install
 ```
 ```
   * copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
