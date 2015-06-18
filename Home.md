@@ -28,7 +28,7 @@ php composer.phar dump-autoload --optimize
 ###3) 
   edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
    
-
+[Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
 
 ###The Layout
 the expected install is expected to use composer https://getcomposer.org/
