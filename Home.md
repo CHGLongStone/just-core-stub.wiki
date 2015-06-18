@@ -55,7 +55,9 @@ All of the application business logic should be contained in separate directory 
 
 JCORE uses *.php files for almost all configuration settings in a similar manner to Zend Framework configurations. 
 files use the name spaces
-** error.global.php - a global file (across repository installs)
+
+* error.php - an example file
+* error.global.php - a global file (across repository installs)
 * error.local.php - a file local to the particular instance
 
 These configuration files are loaded in the sequence *.global.php, *.local.php and the configuration arrays are *squashed* with the later definition taking precedence.
