@@ -1,6 +1,6 @@
 stub_AJAX 
 ## stub_AJAX example
-[project name]/APIS/stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX)
+[[project name]/APIS/stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX)
 * DAO_example.php
 * example.php
 * index.php
