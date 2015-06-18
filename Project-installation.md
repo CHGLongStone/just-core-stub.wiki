@@ -28,7 +28,7 @@ php composer.phar dump-autoload --optimize
 
 ###4) 
   * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS) 
-   #### typical website based install
+   ####typical website based install
      - create a directory called httpd in your base install 
      - copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
      - create a directory called /api/ in your httpd directory 
@@ -43,7 +43,7 @@ php composer.phar dump-autoload --optimize
 	SetEnv APPLICATION_ENV "DEV"
 </Directory>
 ```
-  #### typical api based install
+  ####typical api based install
    * copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
    * configure your web application server to allow access to this directory
     - set the virtual host configuration
@@ -57,7 +57,7 @@ php composer.phar dump-autoload --optimize
 </Directory>
 ```
 
-#### stub_AJAX example
+####stub_AJAX example
 [[project name]/APIS/stub_AJAX ](https://github.com/CHGLongStone/just-core-stub/wiki/stub_AJAX-example)
 
 
