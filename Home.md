@@ -35,21 +35,53 @@ error.local.php - a file local to the particular instance
 
 These configuration files are loaded in the sequence *.global.php, *.local.php and the configuration arrays are *squashed* with the later definition taking precedence.
 
- CACHE_SOURCE, DATA and LOG are discussed in those subsections
-pay particular attention to connections with MySQL when using multiple data sources
+Keep your sensitive settings in *.local.php files. *.local.php files are already in the git ignore list so the will not be propagated by a sloppy programmer through your primary source control.
 
-####JCORE/[CORE]
-the foundation. Authentication/Authorization, Cache (opcode and data), Exception, Localization, LIB (3rd party tools), Load (bootstrap and autoload ) ,  Package utilities, Templater and Transport layer 
-####JCORE/[PLUGINS]
-default directory for packages and some example packages 
-####JCORE/[PACKAGES]
-default directory for packages and some example packages 
-####JCORE/[TEMPLATES]
-example templates for various file types CSS, HTML, Javascript, PHP and XML
+####JCORE/[APIS]
+examples for HTTP or command line exposed directories 
+####JCORE/[CACHE]
+default directory caching in the installed directory 
+####JCORE/[SERVICES]
+default directory for your own development use whatever directory structure you like 
+this directory is already defined in composer to be parsed for properly name spaced files 
+add other directories if you need theme or add any structure you like under 
+```
+	"autoload" : {
+		"classmap" : [
+			"SERVICES"
+		]
+	}
+```
+[Composer: Autoloading](https://getcomposer.org/doc/01-basic-usage.md#autoloading)
 
-####JCORE: [PACKAGES] vs [PLUGINS]
+####JCORE: [PACKAGES and PLUGINS]
+use composer to include 3rd party libraries 
+```
+	"require" : {
+		"php" : ">=5.3.3",
+		"just-core/foundation" : "0.5.*",
+		"just-core/foundation" : "dev-master"
+	},
+```
 
-Given that JCORE is explicitly SOA plugins are meant to be discrete service objects/sets. Packages can be understood as collections of plugins to create an application or more complex API
+[Composer: Require](https://getcomposer.org/doc/01-basic-usage.md#the-require-key)
+[Composer: Packagist](https://getcomposer.org/doc/01-basic-usage.md#packagist)
+[Packagist](https://packagist.org/)
 
+####JCORE:[foundation]
+vendor/just-core/foundation/CORE the foundation. 
+[just-core](https://github.com/CHGLongStone/just-core/wiki)
+
+ - Authentication/Authorization 
+ - Cache (opcode and data) 
+ - Data layer (DAO and connection management) 
+ - Exception, Localization 
+ - Load (bootstrap and autoload )
+ - Templater 
+ - Transport layer 
+
+Given that JCORE is explicitly SOA (Service Oriented Architecture), plugins are meant to be discrete service objects/sets. 
+
+The primary example is the JSON RPC 1.0/AJAX compliant API the example service class 
 
 [[project_screenshots]]
