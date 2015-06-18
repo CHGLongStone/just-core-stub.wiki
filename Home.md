@@ -15,26 +15,8 @@ This project is an example of how to use the [just-core framework](https://githu
            - add it to your own repository
     - Public repository: feel free to fork this
 
-##Project install
-
-###1)
-- git clone the project to your environment 
-
-###2)
-  you will need to have access to a shell in your environment to use the install script
-
-`[projectname]/install.sh`
-```
-curl -sS https://getcomposer.org/installer | php
-php composer.phar self-update
-php composer.phar install
-php composer.phar update
-php composer.phar dump-autoload --optimize 
-```
-###3) 
-  edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
-   
-[Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
+###Project install
+[Project-installation](https://github.com/CHGLongStone/just-core-stub/wiki/Project-installation)
 
 ###The Layout
 the expected install is expected to use composer https://getcomposer.org/
