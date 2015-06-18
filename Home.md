@@ -1,9 +1,6 @@
 
 #Project Summary
 
- 
- <br> <br> <br>
-
 This project is an example of how to use the [just-core framework](https://github.com/CHGLongStone/just-core) 
 ##Project setup
     - Private repository: 
@@ -13,8 +10,10 @@ This project is an example of how to use the [just-core framework](https://githu
     - Public repository: feel free to fork this
 
 ##Project install
+
 ###1)
 - git clone the project to your environment 
+
 ###2)
   you will need to have access to a shell in your environment to use the install script
 
