@@ -46,8 +46,8 @@ php composer.phar dump-autoload --optimize
   * typical api based install
 ```
 ```
-  - copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
-  - configure your web application server to allow access to this directory
+    - copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
+    - configure your web application server to allow access to this directory
 
 
 
