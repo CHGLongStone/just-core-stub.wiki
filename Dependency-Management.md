@@ -14,13 +14,24 @@ Composer can also add your own PSR-4 namespace compliant functions and classes i
 ```
 
 
-####just-core: [PACKAGES and PLUGINS]
-use composer to include 3rd party libraries 
+#### PACKAGES and PLUGINS
+Use composer to include 3rd party libraries. All public just-core packages are [registered](https://packagist.org/packages/just-core/) with [Packagist](https://packagist.org).
+
 ```
 	"require" : {
-		"php" : ">=5.3.3",
-		"just-core/foundation" : "0.5.*",
-		"just-core/foundation" : "dev-master"
+		"php" : ">=5.3.7",
+		"just-core/foundation" : "dev-master",
+		"just-core/auth-page" : "dev-master",
+		"just-core/auth-login" : "dev-master",
+		"just-core/data-postgres" : "dev-master",
+		"just-core/dao-orm" : "dev-master",
+		"just-core/metronic" : "dev-master",
+		"just-core/cli-harness" : "dev-master",
+		"just-core-scripts" : "dev-master",
+		"just-core/http-optimization" : "dev-master",
+		"kriswallsmith/assetic" : "@dev",
+		"mrclay/minify" : "2.3.0",
+		"natxet/CssMin": "v3.0.4",
 	},
 ```
 
