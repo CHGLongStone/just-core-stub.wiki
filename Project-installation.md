@@ -1,16 +1,9 @@
-####Menu
-* [Project Summary](https://github.com/CHGLongStone/just-core-stub/wiki)
-* [APIs](https://github.com/CHGLongStone/just-core-stub/wiki/APIs)
-* [INSTALLATION](https://github.com/CHGLongStone/just-core-stub/wiki/Project-Installation)
-* []()
-
-
 ##Project install
 
-###1) Get the stub
+### 1) Get the stub
 - git clone the project to your environment 
 
-###2) Run the install script
+### 2) Run the install script
   you will need to have access to a shell in your environment that supports curl and php at the command line to use the install script
 
 `[projectname]/install.sh`
@@ -21,16 +14,18 @@ php composer.phar install
 php composer.phar update
 php composer.phar dump-autoload --optimize 
 ```
-###3) Configure the Environment(s)
-  edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
+### 3) Configure just-core 
+  edit the configuration files in `[projectname]/CONFIG/AUTOLOAD`
+
+you'll need to set DB, credentials, Data Source Name and other application settings
    
 [Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
 
-###4) 
+###4) Configure (Virtual) Host directives
   * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS)
  
 
-####typical api focused install
+#### typical api focused install
    * copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
    * configure your web application server to allow access to this directory
     - set the virtual host configuration
