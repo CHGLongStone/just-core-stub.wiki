@@ -1,5 +1,14 @@
 Dependency management is handled through [Composer](https://getcomposer.org/)
 
+####Composer Quick Links
+* [Composer: Require](https://getcomposer.org/doc/01-basic-usage.md#the-require-key)
+* [Composer: Packagist](https://getcomposer.org/doc/01-basic-usage.md#packagist)
+* [Composer: Repositories](https://getcomposer.org/doc/05-repositories.md)
+* [Composer: Autoloading](https://getcomposer.org/doc/01-basic-usage.md#autoloading)
+* [Packagist](https://packagist.org/)
+
+
+
 You can easily include other packages that are available through the [composer load mechanism](https://getcomposer.org/doc/05-repositories.md) including your own private repositories.
 
 Composer can also add your own PSR-4 namespace compliant functions and classes into the autoload schema through the  [autoload.classmap](https://getcomposer.org/doc/01-basic-usage.md#autoloading) array. For example:
