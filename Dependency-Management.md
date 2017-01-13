@@ -1,34 +1,10 @@
+Dependency management is handled through [Composer](https://getcomposer.org/)
 
- <br> <br> <br>
-####[project name]/[APIS]
-contains example API's (SOA, ReST, basic HTTP) as well as the "default_admin_api" 
-if you want to expose this you can create a symlink under the http directory.
-the API directory itself can contain as little as the index file and the config file. 
+You can easily include other packages that are available through the [composer load mechanism](https://getcomposer.org/doc/05-repositories.md) including your own private repositories.
 
-All of the application business logic should be contained in separate directory ie SERVICES.
-####APPLICATION CONFIGURATION 
-#####[project name]/CONFIG/AUTOLOAD
+Composer can also add your own PSR-4 namespace compliant functions and classes into the autoload schema through the  [autoload.classmap](https://getcomposer.org/doc/01-basic-usage.md#autoloading) array. For example:
 
-
-just-core uses *.php files for almost all configuration settings in a similar manner to Zend Framework configurations. 
-files use the name spaces
-
-* error.php - an example file
-* error.global.php - a global file (across repository installs)
-* error.local.php - a file local to the particular instance
-
-These configuration files are loaded in the sequence *.global.php, *.local.php and the configuration arrays are *squashed* with the later definition taking precedence.
-
-Keep your sensitive settings in *.local.php files. *.local.php files are already in the git ignore list so the will not be propagated by a sloppy programmer through your primary source control.
-
-
-####[project name]/[CACHE]
-default directory caching in the installed directory 
-
-####[project name]/[SERVICES]
-default directory for your own development use whatever directory structure you like 
-this directory is already defined in composer to be parsed for properly name spaced files 
-add other directories if you need theme or add any structure you like under 
+[project name]/[SERVICES] is the default directory for your own development but you can include whatever directories you like under the classmap. 
 ```
 	"autoload" : {
 		"classmap" : [
@@ -36,7 +12,7 @@ add other directories if you need theme or add any structure you like under
 		]
 	}
 ```
-[Composer: Autoloading](https://getcomposer.org/doc/01-basic-usage.md#autoloading)
+
 
 ####just-core: [PACKAGES and PLUGINS]
 use composer to include 3rd party libraries 
@@ -48,7 +24,5 @@ use composer to include 3rd party libraries
 	},
 ```
 
-[Composer: Require](https://getcomposer.org/doc/01-basic-usage.md#the-require-key)
-[Composer: Packagist](https://getcomposer.org/doc/01-basic-usage.md#packagist)
-[Packagist](https://packagist.org/)
+
 
