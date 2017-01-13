@@ -7,10 +7,10 @@
 
 ##Project install
 
-###1)
+###1) Get the stub
 - git clone the project to your environment 
 
-###2)
+###2) Run the install script
   you will need to have access to a shell in your environment that supports curl and php at the command line to use the install script
 
 `[projectname]/install.sh`
@@ -21,7 +21,7 @@ php composer.phar install
 php composer.phar update
 php composer.phar dump-autoload --optimize 
 ```
-###3) 
+###3) Configure the Environment(s)
   edit the configuration files `[projectname]/CONFIG/AUTOLOAD`
    
 [Application Configuration](https://github.com/CHGLongStone/just-core-stub/wiki#application-configuration)
@@ -29,22 +29,8 @@ php composer.phar dump-autoload --optimize
 ###4) 
   * determine the  [base install you would like](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS)
  
-####typical website based install
-     - create a directory called httpd in your base install 
-     - copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
-     - create a directory called /api/ in your httpd directory 
-     - copy the contents of [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) into your new httpd/api/ directory
-    - set the virtual host configuration
-```
-<Directory [base_path]/[install_instance]/httpd>
-	DirectoryIndex index.php
-	AllowOverride All
-	Order allow,deny
-	Allow from all
-	SetEnv APPLICATION_ENV "DEV"
-</Directory>
-```
-####typical api based install
+
+####typical api focused install
    * copy the [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) directory into your own directory 
    * configure your web application server to allow access to this directory
     - set the virtual host configuration
@@ -57,9 +43,19 @@ php composer.phar dump-autoload --optimize
 	SetEnv APPLICATION_ENV "DEV"
 </Directory>
 ```
-
-####stub_AJAX example
-[[project name]/APIS/stub_AJAX ](https://github.com/CHGLongStone/just-core-stub/wiki/stub_AJAX-example)
-
-
+#### typical website focused install
+- create a directory called httpd in your base install 
+- copy the contents of [default_http](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/default_http) into your new httpd directory
+- create a directory called /api/ in your httpd directory 
+- copy the contents of [stub_AJAX](https://github.com/CHGLongStone/just-core-stub/tree/master/APIS/stub_AJAX) into your new httpd/api/ directory
+    - set the virtual host configuration
+```
+<Directory [base_path]/[install_instance]/httpd>
+	DirectoryIndex index.php
+	AllowOverride All
+	Order allow,deny
+	Allow from all
+	SetEnv APPLICATION_ENV "DEV"
+</Directory>
+```
 
